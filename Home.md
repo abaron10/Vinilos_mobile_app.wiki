@@ -1,4 +1,4 @@
-## Proyecto Ionic
+## Proyecto Vinilos
 ### Integrantes
 
 | Nombre                | Correo                     |
