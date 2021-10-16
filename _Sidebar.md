@@ -2,9 +2,9 @@
 * [Backlog / Planeación]()
 * [Diseño UX]()
 * [Retrospectiva]()
-###### Spring 1 
+###### Sprint 1 
   
-###### Spring 2 
+###### Sprint 2 
 
 ###### Contrato del Equipo
 * [Reglas de trabajo]()
