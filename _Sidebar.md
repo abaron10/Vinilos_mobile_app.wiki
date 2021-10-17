@@ -1,5 +1,5 @@
 ###### Inception
-* [Backlog / Planeación]()
+* [Backlog / Planeación](https://github.com/abaron10/MISW4203_mobile_app/wiki/Backlog)
 * [Diseño UX]()
 * [Retrospectiva]()
 ###### Sprint 1
