@@ -12,6 +12,9 @@ A continuación se presenta una visión global y desagregada del backlog para el
 | HU04         | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el |
 | HU05         | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese |
 | HU06         | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |
+
+| ID |    Nombre   | Descripción |
+|:--------------:|:--------------------:|:--------------------:|
 | HU07         | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |
 | HU08         | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catalogo |
 | HU09         | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |
