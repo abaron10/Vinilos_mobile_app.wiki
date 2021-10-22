@@ -10,4 +10,4 @@
 
 ###### Contrato del Equipo
 * [Reglas de trabajo](https://github.com/abaron10/MISW4203_mobile_app/wiki/Reglas-de-trabajo)
-* [Video reunión grupal](https://youtu.be/VkypiMAaHEs)
+* [Video reunión grupal Semana 1](https://youtu.be/VkypiMAaHEs)
