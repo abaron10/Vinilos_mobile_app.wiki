@@ -44,3 +44,8 @@ A continuación se presenta una visión global y desagregada del backlog para el
 | HU02 | Consultar información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el   | [Issue #3](https://github.com/abaron10/MISW4203_mobile_app/issues/3) | 5                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
 
 ### Sprint 3
+
+|  ID  |                        Nombre                       | Descripción                                                                                         | Tareas   | Puntos de historia de Usuario | Diseño UI  |
+|:----:|:---------------------------------------------------:|-----------------------------------------------------------------------------------------------------|----------|-------------------------------|------------|
+| HU08 | Asociar tracks con un álbum                         | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                     | [Issue #9](https://github.com/abaron10/MISW4203_mobile_app/issues/9) | 5                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
+| HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [Issue #7](https://github.com/abaron10/MISW4203_mobile_app/issues/7) | 2                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
