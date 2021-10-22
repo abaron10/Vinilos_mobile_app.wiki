@@ -1,5 +1,9 @@
 A continuación se presenta una visión global y desagregada del backlog para el proyecto Vinilos, cabe destacar que para el seguimiento del mismo se hace uso de un tablero de Github en el siguiente [enlace](https://github.com/abaron10/MISW4203_mobile_app/projects/1) en donde se puede encontrar una descripción completa de cada tarea.
 
+**Nota 1: El listado de tareas de cada historia de usuario se encuentra disponible en el Issue correspondiente a cada historia.**
+
+**Nota 2: El diseño UI de cada historia se encuentra disponible en Figma donde cada pantalla esta nombrada con el ID de la historia de usuario. [Prototipo](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos?node-id=0%3A1)**
+
 ### Visión global
 
 | ID |    Nombre   | Descripción |
