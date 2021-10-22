@@ -38,4 +38,9 @@ A continuación se presenta una visión global y desagregada del backlog para el
 
 ### Sprint 2
 
+|  ID  |                      Nombre                      | Descripción                                                                                     | Tareas   | Puntos de historia de Usuario | Diseño UI  |
+|:----:|:------------------------------------------------:|-------------------------------------------------------------------------------------------------|----------|-------------------------------|------------|
+| HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el | [Issue #5](https://github.com/abaron10/MISW4203_mobile_app/issues/5) | 2                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
+| HU02 | Consultar información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el   | [Issue #3](https://github.com/abaron10/MISW4203_mobile_app/issues/3) | 5                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
+
 ### Sprint 3
