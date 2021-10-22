@@ -2,7 +2,7 @@ A continuación se presenta una visión global y desagregada del backlog para el
 
 **Nota 1: El listado de tareas de cada historia de usuario se encuentra disponible en el Issue correspondiente a cada historia.**
 
-**Nota 2: El diseño UI de cada historia se encuentra disponible en Figma donde cada pantalla esta nombrada con el ID de la historia de usuario. [Prototipo](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos?node-id=0%3A1)**
+**Nota 2: El diseño UI de cada historia se encuentra disponible en Figma donde cada pantalla esta nombrada con el ID de la historia de usuario. [Prototipo](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos)**
 
 ### Visión global
 
@@ -31,10 +31,10 @@ A continuación se presenta una visión global y desagregada del backlog para el
 
 |  ID  |                Nombre               | Descripción                                                                                                  | Tareas   | Puntos de historia de usuario | Diseño UI   |
 |:----:|:-----------------------------------:|--------------------------------------------------------------------------------------------------------------|----------|-------------------------------|-------------|
-| HU07 | Crear un álbum                      | Como coleccionista quiero agregar un álbum al listado                                                        | [Issue #8](https://github.com/abaron10/MISW4203_mobile_app/issues/8) | 5                             | Ver nota 2  |
-| HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese | [Issue #6](https://github.com/abaron10/MISW4203_mobile_app/issues/6) | 3                             | Ver nota 2  |
-| HU03 | Consultar el listado de artistas    | Como usuario visitante quiero ver el listado de artistas para escoger lo que mas me interesan                | [Issue #4](https://github.com/abaron10/MISW4203_mobile_app/issues/4) | 3                             | Vert nota 2 |
-| HU01 | Consultar catálogo de álbumes       | Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que mas me interesan       | [Issue #2](https://github.com/abaron10/MISW4203_mobile_app/issues/2) | 3                             | Ver nota 2  |
+| HU07 | Crear un álbum                      | Como coleccionista quiero agregar un álbum al listado                                                        | [Issue #8](https://github.com/abaron10/MISW4203_mobile_app/issues/8) | 5                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos)  |
+| HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese | [Issue #6](https://github.com/abaron10/MISW4203_mobile_app/issues/6) | 3                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos)  |
+| HU03 | Consultar el listado de artistas    | Como usuario visitante quiero ver el listado de artistas para escoger lo que mas me interesan                | [Issue #4](https://github.com/abaron10/MISW4203_mobile_app/issues/4) | 3                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos) |
+| HU01 | Consultar catálogo de álbumes       | Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que mas me interesan       | [Issue #2](https://github.com/abaron10/MISW4203_mobile_app/issues/2) | 3                             | [Ver nota 2](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos)  |
 
 ### Sprint 2
 
