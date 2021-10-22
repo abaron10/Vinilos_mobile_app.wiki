@@ -25,7 +25,7 @@ A continuación se presenta una visión global y desagregada del backlog para el
 
 ### Sprint 1
 
-|  ID  |                Nombre               | Descripción                                                                                                  | Tareas   | Puntos de historia de Usuario | Diseño UI   |
+|  ID  |                Nombre               | Descripción                                                                                                  | Tareas   | Puntos de historia de usuario | Diseño UI   |
 |:----:|:-----------------------------------:|--------------------------------------------------------------------------------------------------------------|----------|-------------------------------|-------------|
 | HU07 | Crear un álbum                      | Como coleccionista quiero agregar un álbum al listado                                                        | Issue #8 | 5                             | Ver nota 2  |
 | HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que mas me interese | Issue #6 | 3                             | Ver nota 2  |
