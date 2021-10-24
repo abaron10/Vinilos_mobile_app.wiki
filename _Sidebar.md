@@ -1,7 +1,7 @@
 ###### Inception
 * [Backlog / Planeación](https://github.com/abaron10/MISW4203_mobile_app/wiki/Backlog)
 * [Diseño UX](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos?node-id=0%3A1)
-* [Retrospectiva]()
+
 ###### Sprint 1
   
 ###### Sprint 2
