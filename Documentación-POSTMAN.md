@@ -1,3 +1,0 @@
-Para la documentación se hizo uso de POSTMAN para almacenar la colección y de igual forma almacenar los resultados de los diferentes escenarios de prueba que se probaron. Cabe mencionar que para que los request de POSTMAN funcionen es necesario configurar el proxy HTTP connect2.virtual.uniandes.edu.co en el puerto 443.
-
-La colección y documentación de POSTMAN se puede consultar en el siguiente [enlace](https://documenter.getpostman.com/view/1524525/UV5agbdT)
