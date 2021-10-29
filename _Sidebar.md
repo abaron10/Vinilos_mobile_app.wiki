@@ -3,6 +3,7 @@
 * [Diseño UX](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos?node-id=0%3A1)
 
 ###### Sprint 1
+* [Estrategia de pruebas](Estrategia-de-pruebas)
   
 ###### Sprint 2
 
