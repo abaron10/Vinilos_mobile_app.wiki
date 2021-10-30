@@ -21,16 +21,16 @@ La información del coleccionista incluye su nombre, información de contacto y 
 
 A continuación se presenta el listado inicial con las funcionalidades presentadas por el sistema, este listado pretende plantear una base inicial de los escenarios que serán probados y analizados:
 
-| ID |    Nombre   | Descripción |
-|:--------------:|:--------------------:|:--------------------:|
-| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de albumes para ver aquellos que están disponibles |
-| HU02         | Consultar información detallada de un álbum | Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label |
-| HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación |
-| HU04         | Consultar la información detallada de un artista | Muestra la información detallada de un artista, como lo es su nombre, descripción, imagen y fecha de nacimiento |
-| HU05         | Consultar listado de coleccionistas | Muestra el listado con los coleccionistas actuales en la aplicación, los cuales pueden crear/agregar nuevos albumes |
-| HU06         | Consultar la información detallada de coleccionista | Muestra la información básica de un coleccionista para poder identificarlo y conocer más de él/ella |
-| HU07         | Crear un álbum | Permite agregar un nuevo album al catálogo de albumes disponibles |
-| HU08         | Asociar tracks con un álbum | Permite agregar una canción nueva a un album disponible en el catálogo de la aplicación |
+| ID |    Nombre   | Descripción | Sprint |
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| HU01         | Consultar catálogo de álbumes | Muestra el catálogo de albumes para ver aquellos que están disponibles | Sprint 1 |
+| HU02         | Consultar información detallada de un álbum | Muestra la información detallada de un álbum, como lo es su nombre, cover, fecha de publicación, descripción, género y record label | Sprint 2 |
+| HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación | Sprint 1 |
+| HU04         | Consultar la información detallada de un artista | Muestra la información detallada de un artista, como lo es su nombre, descripción, imagen y fecha de nacimiento | Sprint 2 |
+| HU05         | Consultar listado de coleccionistas | Muestra el listado con los coleccionistas actuales en la aplicación, los cuales pueden crear/agregar nuevos albumes | Sprint 1 |
+| HU06         | Consultar la información detallada de coleccionista | Muestra la información básica de un coleccionista para poder identificarlo y conocer más de él/ella | Sprint 1 |
+| HU07         | Crear un álbum | Permite agregar un nuevo album al catálogo de albumes disponibles | Sprint 1 |
+| HU08         | Asociar tracks con un álbum | Permite agregar una canción nueva a un album disponible en el catálogo de la aplicación | Sprint 1 |
 
 ### Diagrama de arquitectura
 
@@ -43,7 +43,47 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 ## Contexto de la estrategia de pruebas
 
 ### Objetivos
+Los objetivos principales del período de pruebas es en primera instancia probar la parte funcional de la aplicación asegurándose que los flujos y funcionalidades principales tengan un correcto funcionamiento dando énfasis a la detección de defectos. A continuación se hace un resumen de los objetivos:
+- **OBJ01**:  Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1, es decir, las funcionalidades HU01, HU03, HU05, HU07.
+- **OBJ02**: Detectar defectos en las funcionalidades principales de la aplicación Vinilos.
+- **OBJ03**: Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
+- **OBJ04**: Encontrar y solucionar errores antes de que salgan a producción por medio del uso de pruebas.
+
 ### Duración de la estrategia de pruebas
+La iteración de pruebas se desarrollará en 2 semanas correspondientes al Sprint 1, empezando en la semana del 25 de Octubre del 2021 al 07 de Noviembre del 2021.
+
 ### Presupuesto de pruebas
+Para la realización de las pruebas se cuenta con cuatro ingenieros automatizadores semi senior, lo cual equivale alrededor de 2 años de experiencia de cada ingeniero, se contará con la disponibilidad de 8 horas/persona por semana (esta cantidad de horas no tiene en cuenta el tiempo de desarrollo de las funcionalidades).
+
+#### Recursos humanos
+
+##### Listado de personal
+
+| Personal |    Disponibilidad (horas)   | Experiencia |
+|:--------------:|:--------------------:|:--------------------:|
+| Automatizador 1 |    8   | Semi senior |
+| Automatizador 2  |    8   | Semi senior |
+| Automatizador 3  |    8   | Semi senior |
+| Automatizador 4  |    8   | Semi senior |
+
+Con lo anterior se llega a un total de 32 horas persona disponibles por semana para pruebas que también equivale a 1.920 minutos, 480 por automatizador.
+
+#### Recursos computacionales
+
+El listado de dispositivos con los que se cuentan para la realización de las pruebas se lista a continuación:
+
+##### Hardware
+
+| Nombre |    Disponibilidad (horas)   |
+|:--------------:|:--------------------:|
+| Máquina 1 |    8   |
+| Máquina 2  |    8   |
+| Máquina 3  |    8   |
+| Máquina 4  |    8   |
+
+En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 8 horas se tiene este tiempo también disponible por máquina. 
+
+Por otro lado se lista los software y servicios disponibles para probar la plataforma.
+
 ### T.N.T (Técnica, Niveles y Tipos) de pruebas
 ### Distribución de esfuerzo
