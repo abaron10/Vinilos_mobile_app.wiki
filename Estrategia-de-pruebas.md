@@ -1,5 +1,3 @@
-# Estrategia de pruebas
-
 ## Aplicación bajo pruebas
 ### Nombre de la aplicación
 
