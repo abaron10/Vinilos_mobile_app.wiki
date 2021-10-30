@@ -85,5 +85,58 @@ En principio se cuenta con la máquina dedicada de cada automatizador, como cada
 
 Por otro lado se lista los software y servicios disponibles para probar la plataforma.
 
+| Nombre |    Precio   | Tipo | Link |
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| Espresso |    $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
+
+#### Recursos Económicos para la contratación de servicios/personal**
+
+Para esta estrategia de pruebas no se cuenta con recursos económicos dedicados para tercerizar tareas ya que se cuenta con testers in-house.
+
 ### T.N.T (Técnica, Niveles y Tipos) de pruebas
+
+En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que serán utilizados para cumplir con los objetivos propuestos:
+
+| Nivel |  Tipo | Técnica | Objetivo |
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| Sistema |    E2E, Funcionales, caja negra positivas y negativas   | E2E Automatizadas | OBJ01, OBJ02, OBJ04 |
+| Aceptación |   Funcionales, caja negra, positivas y negativas   | Manuales | OBJ03 |
+
+- **OBJ01:**  Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 1, es decir, las funcionalidades HU01, HU03, HU05, HU07.
+
+Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar de diferentes formas que los flujos principales de la aplicación estén funcionando de forma adecuada. 
+
+- **OBJ02:** Detectar defectos en las funcionalidades principales de la aplicación administradora.
+
+Para detectar defectos en principio se ejecutan pruebas manuales exploratorias negativas, con el fin de encontrar posibles defectos usando datos inválidos o secuencias de pasos complicadas. Después, se automatizan pruebas E2E usando flujos que puedan fallar, para comprobar si en efecto la aplicación falla o si tiene algún mecanismo de feedback o recuperación. Finalmente, a estas pruebas se le añaden datos aleatorios, para así probar si diferentes entradas pueden causes fallas en la aplicación.
+
+- **OBJ03:** Generar la primera versión del inventario de pruebas por medio de pruebas manuales exploratorias.
+
+Una vez desarrollado el set de pruebas positivas y negativas E2E y de exploración manuales, se contara con una primer inventario de pruebas que podrá ejecutarse en próximas iteraciones a menos que haya un cambio significativo en la GUI.
+
+- **OBJ04:** Encontrar y solucionar errores antes de que salgan a producción por medio del uso de pruebas basadas.
+
+En caso de encontrarse defectos con las pruebas realizadas se reportarán los errores a los desarrolladores para que puedan solucionar los errores antes del release y así ejecutar de nuevo las pruebas validando y verificando su funcionamiento.
+
 ### Distribución de esfuerzo
+
+Para la distribución de esfuerzo se planea utilizar como patrón la pirámide de automatización contemplando para esta estrategia la realización de pruebas manuales y pruebas de extremo a extremo.
+
+Las siguientes tablas presentan la distribución de tareas que desarrollará cada automatizador durante cada semana, especificando las horas invertidas:
+
+##### Semana 1
+| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| Planeación | 1 | 1 | 1 | 1|
+| Elaboración de estrategia de pruebas | 2 | 2 | 2 | 2 |
+| Setup ambiente de desarrollo | 1 | 1 | 1 | 1|
+| Inicio desarrollo de funcionalidades | 4 | 4 | 4 | 4|
+
+##### Semana 2
+| Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
+|:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| Finalización desarrollo de funcionalidades | 3 | 3 | 3 | 3 |
+| Elaboración de pruebas usando Espresso | 3 | 3 | 3 | 3 |
+| Análisis y documentación de resultados | 1 | 1 | 1 | 1|
+| Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
+
