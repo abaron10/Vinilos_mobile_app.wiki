@@ -26,9 +26,9 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 | HU03         | Consultar el listado de artistas | Muestra el listado actual de artistas disponibles en la aplicación | Sprint 1 |
 | HU04         | Consultar la información detallada de un artista | Muestra la información detallada de un artista, como lo es su nombre, descripción, imagen y fecha de nacimiento | Sprint 2 |
 | HU05         | Consultar listado de coleccionistas | Muestra el listado con los coleccionistas actuales en la aplicación, los cuales pueden crear/agregar nuevos albumes | Sprint 1 |
-| HU06         | Consultar la información detallada de coleccionista | Muestra la información básica de un coleccionista para poder identificarlo y conocer más de él/ella | Sprint 1 |
+| HU06         | Consultar la información detallada de coleccionista | Muestra la información básica de un coleccionista para poder identificarlo y conocer más de él/ella | Sprint 3 |
 | HU07         | Crear un álbum | Permite agregar un nuevo album al catálogo de albumes disponibles | Sprint 1 |
-| HU08         | Asociar tracks con un álbum | Permite agregar una canción nueva a un album disponible en el catálogo de la aplicación | Sprint 1 |
+| HU08         | Asociar tracks con un álbum | Permite agregar una canción nueva a un album disponible en el catálogo de la aplicación | Sprint 8 |
 
 ### Diagrama de arquitectura
 
