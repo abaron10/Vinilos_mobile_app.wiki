@@ -4,7 +4,7 @@
 
 ###### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-pruebas)
-* [Diseño arquitectónico](Estrategia-de-pruebas)
+* [Diseño arquitectónico](Diseño-arquitectónico)
   
 ###### Sprint 2
 
