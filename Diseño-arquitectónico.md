@@ -1,1 +1,13 @@
-sd
+### Diagrama de contexto
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/context.png)
+
+### Diagrama de componentes
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/componentes_user.png)
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/componentes_coll.png)
+
+### Diagrama de clases
+
+### Diagrama de paquetes
