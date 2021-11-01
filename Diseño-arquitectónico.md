@@ -10,4 +10,8 @@
 
 ### Diagrama de clases
 
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/class.png)
+
 ### Diagrama de paquetes
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/package.png)
