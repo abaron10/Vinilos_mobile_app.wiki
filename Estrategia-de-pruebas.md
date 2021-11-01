@@ -32,11 +32,19 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Diagrama de arquitectura
 
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/componentes_user.png)
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/componentes_coll.png)
+
 ### Diagrama de contexto
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/context.png)
 
 ### Modelo de datos
 
 ### Modelo de GUI
+
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/GUI.png)
 
 ## Contexto de la estrategia de pruebas
 
