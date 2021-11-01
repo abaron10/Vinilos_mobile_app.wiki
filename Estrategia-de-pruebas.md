@@ -42,6 +42,8 @@ A continuación se presenta el listado inicial con las funcionalidades presentad
 
 ### Modelo de datos
 
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/class.png)
+
 ### Modelo de GUI
 
 ![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/GUI.png)
