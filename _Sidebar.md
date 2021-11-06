@@ -6,6 +6,7 @@
 ###### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](Diseño-arquitectónico)
+* [Escenarios de prueba](https://uniandes-my.sharepoint.com/:x:/g/personal/wr_ravelo_uniandes_edu_co/EfJOc9fkEHtEprVsydU8yJ4BH7HXwm38Pw1dav317RDjNQ?e=bnpWSZ)
   
 ###### Sprint 2
 
