@@ -82,12 +82,22 @@ El listado de dispositivos con los que se cuentan para la realización de las pr
 
 ##### Hardware
 
-| Nombre |    Disponibilidad (horas)   |
-|:--------------:|:--------------------:|
-| Máquina 1 |    8   |
-| Máquina 2  |    8   |
-| Máquina 3  |    8   |
-| Máquina 4  |    8   |
+| Nombre |    Disponibilidad (horas)   | SO | RAM (GB)|
+|:--------------:|:--------------------:|:---------:|:---------:|
+| Máquina 1 |    8   | MacOS | 16 |
+| Máquina 2  |    8   | MacOS | 32 |
+| Máquina 3  |    8   | MacOS | 32 |
+| Máquina 4  |    8   | Windows | 32 |
+
+Además, se usarán dispositivos Android para probar la aplicación móvil
+
+| Nombre |    Disponibilidad (horas)   | Android version | Android API |
+|:--------------:|:--------------------:|:---------:|:---------:|
+| Emulador 1 |    8   | 11 | 30 |
+| Dispositivo 2  |    8   | 10 | 29 |
+| Dispositivo 3  |    8   | 10 | 29 |
+| Dispositivo 4  |    8   | 10 | 29 |
+
 
 En principio se cuenta con la máquina dedicada de cada automatizador, como cada uno esta disponible 8 horas se tiene este tiempo también disponible por máquina. 
 
