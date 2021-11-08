@@ -14,4 +14,4 @@
 
 ### Diagrama de paquetes
 
-![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/package.png)
+![](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/package2.png)
