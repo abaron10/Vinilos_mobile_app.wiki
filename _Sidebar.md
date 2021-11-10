@@ -1,3 +1,7 @@
+###### General
+
+* [Escenarios de prueba](https://uniandes-my.sharepoint.com/:x:/g/personal/wr_ravelo_uniandes_edu_co/EfJOc9fkEHtEprVsydU8yJ4BH7HXwm38Pw1dav317RDjNQ?e=bnpWSZ)
+
 ###### Inception
 * [Backlog / Planeación](https://github.com/abaron10/MISW4203_mobile_app/wiki/Backlog)
 * [Diseño UX](https://www.figma.com/file/gYtxcK1bKTSy5Sppwxg4wy/Vinilos?node-id=0%3A1)
@@ -6,7 +10,6 @@
 ###### Sprint 1
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](Diseño-arquitectónico)
-* [Escenarios de prueba](https://uniandes-my.sharepoint.com/:x:/g/personal/wr_ravelo_uniandes_edu_co/EfJOc9fkEHtEprVsydU8yJ4BH7HXwm38Pw1dav317RDjNQ?e=bnpWSZ)
 * [Resultado escenarios de prueba](Resultado-estrategia-de-pruebas)
 * [APK](https://www.mediafire.com/file/rxwn3xydu69zgtv/Vinilos-Entrega1.apk/file)
   
