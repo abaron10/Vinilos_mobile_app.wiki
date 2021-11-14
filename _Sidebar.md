@@ -16,6 +16,8 @@
   
 ###### Sprint 2
 
+* [Retrospectiva](https://miro.com/app/board/o9J_ljD2Mg4=/?invite_link_id=940924665264)
+
 ###### Sprint 3
 
 ###### Contrato del Equipo
