@@ -17,8 +17,6 @@
 ###### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](Diseño-arquitectónico)
-* [Resultado escenarios de prueba](Resultado-estrategia-de-pruebas)
-* [APK](https://www.mediafire.com/file/rxwn3xydu69zgtv/Vinilos-Entrega1.apk/file)
 * [Retrospectiva](https://miro.com/app/board/o9J_ljD2Mg4=/?invite_link_id=940924665264)
 
 ###### Sprint 3
