@@ -32,4 +32,4 @@
 * [Video reunión grupal Semana 3](https://youtu.be/UU7Vt-ndORY)
 * [Video reunión grupal Semana 4](https://youtu.be/Pa5j7uo7Wl8)
 * [Video reunión grupal Semana 5](https://youtu.be/LPZOQ6SSFyc)
-
+* [Video reunión grupal Semana 6](https://youtu.be/Dim_JyWpv7M)
