@@ -19,7 +19,7 @@
 * [Estrategia de pruebas](Estrategia-de-pruebas)
 * [Diseño arquitectónico](Diseño-arquitectónico)
 * [Retrospectiva](https://miro.com/app/board/o9J_ljD2Mg4=/?invite_link_id=940924665264)
-* [Perfilamiento y micro-optimizaciones](Perfilamiento-y-micro-optimizaciones)
+* [Perfilamiento y micro-optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
 
 ###### Sprint 3
 
