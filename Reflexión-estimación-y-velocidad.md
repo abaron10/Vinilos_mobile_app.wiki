@@ -1,1 +1,3 @@
-Estimación y velocidad
+# Reflexión de la estimación
+
+# Gráfico de velocidad
