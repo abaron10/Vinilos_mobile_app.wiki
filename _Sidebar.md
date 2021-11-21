@@ -16,7 +16,7 @@
 * [Reflexión estimación y velocidad](Reflexión-estimación-y-velocidad)
   
 ###### Sprint 2
-* [Estrategia de pruebas](Estrategia-de-pruebas)
+* [Estrategia de pruebas](Estrategia-de-pruebas-2)
 * [Diseño arquitectónico](Diseño-arquitectónico)
 * [Resultado escenarios de prueba]()
 * [APK]()
