@@ -18,7 +18,7 @@
 ###### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-pruebas-2)
 * [Diseño arquitectónico](Diseño-arquitectónico)
-* [Resultado escenarios de prueba]()
+* [Resultado escenarios de prueba](Resultado-estrategia-de-pruebas-2)
 * [APK](https://www.mediafire.com/file/nslt9bnynre8a98/Vinilos-Entrega2.apk/file)
 * [Retrospectiva](https://miro.com/app/board/o9J_ljD2Mg4=/?invite_link_id=940924665264)
 * [Perfilamiento y micro-optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
