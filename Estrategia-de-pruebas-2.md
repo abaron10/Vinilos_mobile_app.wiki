@@ -94,7 +94,7 @@ Además, se usarán dispositivos Android para probar la aplicación móvil
 | Nombre |    Disponibilidad (horas)   | Android version | Android API | Tipo de dispositivo | RAM | Marca |
 |:--------------:|:--------------------:|:---------:|:---------:|:---------:|:---------:|:---------:|
 | Dispositivo 1 |    8   | 11 | 30 | Físico | 8 GB | Oneplus 6T |
-| Dispositivo 2  |    8   | 10 | 29 | Físico | 8 GB | |
+| Dispositivo 2  |    8   | 10 | 29 | Físico | 4 GB | Redmi Note 9 |
 | Dispositivo 3  |    8   | 10 | 29 | Físico | 8 GB | |
 
 
