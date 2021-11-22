@@ -157,3 +157,11 @@ Las siguientes tablas presentan la distribución de tareas que desarrollará cad
 | Análisis y documentación de resultados | 1 | 1 | 1 | 1|
 | Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
 
+#### Análisis de desempeño
+
+Para cumplir el objetivo OBJ4, el cual está relacionado con el perfilamiento y mejora de usos de recursos de la aplicación, se usó el Profiler que ofrece Android Studio. Dicha herramienta permite monitorear el uso de CPU, Memoria, Energía y Red a medida que se va navegando en la app. Es por esto que se encendió el profiler y se realizaron las acciones de las 5 historias de usuario en cada uno de los dispositivos físicos mencionados anteriormente. Esto se realizó en dos momentos, la primera vez para identificar consumo de recursos y puntos de mejora y la segunda vez, después de implementar las micro optimizaciones, almacenamiento local y corrutinas, para comparar si el uso de recursos mejoró.
+
+En lo que respecta a la experiencia de usuario mientras se navega la aplicación móvil, se pudo observar un cambio al abrir las secciones de Albums, Artistas y Coleccionistas, dado que antes salía una animación de _loading_ y tardaba entre 2 y 3 segundos en cargar los listados. Sin embargo, luego de aplicar micro optimizaciones e implementar almacenamiento local, se pudo observar que el tiempo en cargar los listados de Albums, Artistas y Coleccionistas se redujo bastante, al punto que la animación de _loading_ es visible por menos de un segundo. Para manejar el escenario de cuando se crea un nuevo álbum y evitar que se siga consultando el caché (dado que el nuevo álbum no va a estar ahí),  el caché se limpia luego de que se crea un álbum, para que así se consulte el servicio en backend y el listado de álbumes esté actualizado.
+
+Por otra parte, para ver más detalles del uso de CPU, Memoria, Energía y Red, se puede observar el perfilamiento en los 3 dispositivos y las mejoras implementadas en el documento de perfilamiento.
+
