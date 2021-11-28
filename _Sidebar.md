@@ -14,7 +14,6 @@
 * [APK](https://www.mediafire.com/file/rxwn3xydu69zgtv/Vinilos-Entrega1.apk/file)
 * [Retrospectiva](https://miro.com/app/board/o9J_lj9KPh0=/?invite_link_id=955922526512)
 * [Reflexión estimación y velocidad](Reflexión-estimación-y-velocidad)
-  
 ###### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-pruebas-2)
 * [Diseño arquitectónico](Diseño-arquitectónico)
@@ -34,4 +33,4 @@
 * [Video reunión grupal Semana 4](https://youtu.be/Pa5j7uo7Wl8)
 * [Video reunión grupal Semana 5](https://youtu.be/LPZOQ6SSFyc)
 * [Video reunión grupal Semana 6](https://youtu.be/Dim_JyWpv7M)
-* [Video reunión grupal Semana 7]()
+* [Video reunión grupal Semana 7](https://youtu.be/UTdQeNFb1AU)
