@@ -14,6 +14,7 @@
 * [APK](https://www.mediafire.com/file/rxwn3xydu69zgtv/Vinilos-Entrega1.apk/file)
 * [Retrospectiva](https://miro.com/app/board/o9J_lj9KPh0=/?invite_link_id=955922526512)
 * [Reflexión estimación y velocidad](Reflexión-estimación-y-velocidad)
+
 ###### Sprint 2
 * [Estrategia de pruebas](Estrategia-de-pruebas-2)
 * [Diseño arquitectónico](Diseño-arquitectónico)
@@ -24,6 +25,12 @@
 * [Reflexión estimación y velocidad](Reflexión-estimación-y-velocidad-2)
 
 ###### Sprint 3
+* [Estrategia de pruebas](Estrategia-de-pruebas-3)
+* [Diseño arquitectónico](Diseño-arquitectónico)
+* [Resultado escenarios de prueba]()
+* [APK]()
+* [Perfilamiento y micro-optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
+
 
 ###### Contrato del Equipo
 * [Reglas de trabajo/Franja de reunión](https://github.com/abaron10/MISW4203_mobile_app/wiki/Reglas-de-trabajo)
