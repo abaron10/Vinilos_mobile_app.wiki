@@ -51,3 +51,8 @@ Finalmente, 6400 eventos aleatorios:
 
 
 Después de ejecutar las pruebas aleatorias, la aplicación se comportó según lo esperado y no se generó ningún crash. Del monkey podemos concluir que en ocasiones se queda atrapado en una sola actividad y vuelve a realizar las mismas acciones una y otra vez sobre la misma pantalla, por lo que llega a un punto en el que no hace sentido seguir haciendo lo mismo sobre la misma actividad. Es por esto que sería bueno agregarle memoria para evitar que se quede atrapado y así pueda continuar explorando diferentes pantallas.
+
+
+#### TestLab
+
+Para realizar las pruebas se creó una nueva app en la consola de Firebase y se ejecutó el test inicial en el dispositivo por defecto: _Pixel 3, API Level 28_
