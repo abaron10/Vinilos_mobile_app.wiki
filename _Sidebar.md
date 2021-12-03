@@ -33,7 +33,6 @@
 * [Perfilamiento y micro-optimizaciones - PDF]()
 * [Accesibilidad- Documento Word](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/ES1o3hTC4bJEgRl4IsEik-8B8m08qaFJxhkYSKue_wg-rA?e=2tjz88)
 * [Accesibilidad- PDF]()
-* [Reflexión estimación y velocidad](Reflexión-estimación-y-velocidad-3)
 
 
 ###### Contrato del Equipo
