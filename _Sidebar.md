@@ -27,7 +27,7 @@
 ###### Sprint 3
 * [Estrategia de pruebas](Estrategia-de-pruebas-3)
 * [Diseño arquitectónico](Diseño-arquitectónico)
-* [Resultado escenarios de prueba]()
+* [Resultado escenarios de prueba](Resultado-estrategia-de-pruebas-3)
 * [APK]()
 * [Perfilamiento y micro-optimizaciones - WORD](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
 * [Perfilamiento y micro-optimizaciones - PDF]()
