@@ -29,7 +29,10 @@
 * [Diseño arquitectónico](Diseño-arquitectónico)
 * [Resultado escenarios de prueba]()
 * [APK]()
-* [Perfilamiento y micro-optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
+* [Perfilamiento y micro-optimizaciones - WORD](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
+* [Perfilamiento y micro-optimizaciones - PDF]()
+* [Accesibilidad- Documento Word](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/ES1o3hTC4bJEgRl4IsEik-8B8m08qaFJxhkYSKue_wg-rA?e=2tjz88)
+* [Accesibilidad- PDF]()
 
 
 ###### Contrato del Equipo
