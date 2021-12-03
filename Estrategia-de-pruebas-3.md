@@ -149,14 +149,15 @@ Las siguientes tablas presentan la distribución de tareas que desarrollará cad
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 | Planeación | 1 | 1 | 1 | 1|
 | Elaboración de estrategia de pruebas | 2 | 2 | 2 | 2 |
-| Desarrollo de 6ta, 7ma, 8 funcionalidad | 0 | 4 | 4 | 4 |
-| Inicio desarrollo mejoras de accesibilidad | 4 | 0 | 0 | 0 |
+| Desarrollo de 6ta, 7ma, 8 funcionalidad | 0 | 5 | 5 | 5 |
+| Inicio desarrollo mejoras de accesibilidad | 5 | 0 | 0 | 0 |
 
 ##### Semana 2
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 | Finalización desarrollo mejoras de accesibilidad | 3 | 3 | 3 | 3 |
-| Elaboración de perfilamiento en diferentes dispositivos | 3 | 3 | 3 | 3 |
+| Elaboración de perfilamiento en diferentes dispositivos | 1 | 1 | 1 | 1 |
+| Ejecución pruebas de reconocimiento | 2 | 2 | 2 | 2 |
 | Análisis y documentación de resultados | 1 | 1 | 1 | 1|
 | Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
 
