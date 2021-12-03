@@ -169,3 +169,9 @@ En lo que respecta a la experiencia de usuario mientras se navega la aplicación
 
 Por otra parte, para ver más detalles del uso de CPU, Memoria, Energía y Red, se puede observar el perfilamiento en los 3 dispositivos y las mejoras implementadas en el documento de [perfilamiento y micro-optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
 
+### Revisión de accesibilidad
+
+Con el propósito de mejorar la accesibilidad y usabilidad para usuarios con alguna discapacidad realizaremos una revisión de accesibilidad de la aplicación utilizando dos diferentes herramientas. La primera será el Linter de Android Studio el cual usaremos para realizar un análisis estático del código XML para que nos proporcione información de cuales atributos no son del todo accesibles y si es posible por medio de campos como content description mejorar su descripción. Por otro utilizaremos la aplicación llamada Accesibility Scanner de Google para Android, para hacer una grabación de todas las pantallas de la app y así recibir sugerencias de mejoras de accesibilidad tanto para campos como colores y contrastes de la aplicación. Finalmente, los desarrolladores realizaran ajustes para todas estas sugerencias.
+
+Por otra parte, para ver más detalles del los resultados recibidos al realizar estos procedimientos descritos es posible revisar el documento [Accesibilidad](https://github.com/abaron10/MISW4203_mobile_app/blob/master/reportes/Accesibilidad.pdf)
+
