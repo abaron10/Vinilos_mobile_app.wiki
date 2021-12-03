@@ -105,6 +105,8 @@ Por otro lado se lista los software y servicios disponibles para probar la plata
 | Nombre |    Precio   | Tipo | Link |
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|
 | Espresso |    $0   | E2E Testing | https://developer.android.com/training/testing/espresso |
+| ADB |    $0   | Aleatorias/Reconocimiento | https://developer.android.com/studio/command-line/adb |
+| Firebase TestLab |    $0   | Aleatorias/Reconocimiento | https://firebase.google.com/docs/test-lab |
 
 #### Recursos Económicos para la contratación de servicios/personal**
 
@@ -116,16 +118,17 @@ En la siguiente tabla se presenta las técnicas, niveles y tipos de pruebas que 
 
 | Nivel |  Tipo | Técnica | Objetivo |
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|
+| Sistema |    Funcionales, caja negra positivas y negativas   | Exploratorias | OBJ01, OBJ02, OBJ03 |
 | Sistema |    E2E, Funcionales, caja negra positivas y negativas   | E2E Automatizadas | OBJ01, OBJ02, OBJ03 |
 | Aceptación |   Funcionales, caja negra, positivas y negativas   | Manuales | OBJ04 |
 
 - **OBJ01:**  Ejecutar los flujos principales de la aplicación detallados en el listado de funcionalidades para el Sprint 3, es decir, las funcionalidades HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08.
 
-Para ejecutar los principales flujos de la aplicación se utiliza pruebas manuales y E2E automatizadas. De esta forma, se puede probar de diferentes formas que los flujos principales de la aplicación estén funcionando de forma adecuada. 
+Para ejecutar los principales flujos de la aplicación se utiliza pruebas aleatorias, pruebas manuales y E2E automatizadas. De esta forma, se puede probar de diferentes formas que los flujos principales de la aplicación estén funcionando de forma adecuada. Además, se prueban acciones e inputs que normalmente no se le ocurren a los usuarios (monkeys) para probar diferentes perspectivas.
 
 - **OBJ02:** Detectar defectos en las funcionalidades principales de la aplicación administradora.
 
-Para detectar defectos en principio se ejecutan pruebas manuales exploratorias negativas, con el fin de encontrar posibles defectos usando datos inválidos o secuencias de pasos complicadas. Después, se automatizan pruebas E2E usando flujos que puedan fallar, para comprobar si en efecto la aplicación falla o si tiene algún mecanismo de feedback o recuperación. Finalmente, a estas pruebas se le añaden datos aleatorios, para así probar si diferentes entradas pueden causes fallas en la aplicación.
+Para detectar defectos en principio se ejecutan pruebas manuales exploratorias negativas, con el fin de encontrar posibles defectos usando datos inválidos o secuencias de pasos complicadas. Después, se automatizan pruebas E2E usando flujos que puedan fallar, para comprobar si en efecto la aplicación falla o si tiene algún mecanismo de feedback o recuperación. Además, a estas pruebas se le añaden datos aleatorios, para así probar si diferentes entradas pueden causes fallas en la aplicación. Finalmente, se hacen pruebas exploratorias por medio de monkeys y testlab para probar acciones diferentes que pueden generar fallos.
 
 - **OBJ03:** Encontrar y solucionar errores antes de que salgan a producción por medio del uso de pruebas basadas.
 
@@ -146,13 +149,13 @@ Las siguientes tablas presentan la distribución de tareas que desarrollará cad
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 | Planeación | 1 | 1 | 1 | 1|
 | Elaboración de estrategia de pruebas | 2 | 2 | 2 | 2 |
-| Desarrollo de 5ta funcionalidad | 4 | 0 | 0 | 0 |
-| Inicio desarrollo micro-optimizaciones | 0 | 4 | 4 | 4 |
+| Desarrollo de 6ta, 7ma, 8 funcionalidad | 0 | 4 | 4 | 4 |
+| Inicio desarrollo mejoras de accesibilidad | 4 | 0 | 0 | 0 |
 
 ##### Semana 2
 | Tarea |  Ingeniero 1 | Ingeniero 2 | Ingeniero 3 | Ingeniero 4|
 |:--------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-| Finalización desarrollo micro-optimizaciones | 3 | 3 | 3 | 3 |
+| Finalización desarrollo mejoras de accesibilidad | 3 | 3 | 3 | 3 |
 | Elaboración de perfilamiento en diferentes dispositivos | 3 | 3 | 3 | 3 |
 | Análisis y documentación de resultados | 1 | 1 | 1 | 1|
 | Cierre de Sprint y retrospectiva | 1 | 1 | 1 | 1|
