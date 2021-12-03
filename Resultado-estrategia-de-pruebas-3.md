@@ -8,8 +8,10 @@ Además, se presentan los parámetros usados en las pruebas de reconocimiento:
 
 Se empezó ejecutando 100 eventos aleatorios:
 
-![monkey 100 eventos](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/monkey100.png)
-[![monkey 100 eventos video](http://img.youtube.com/vi/w_UKnhmHUGU/0.jpg)](https://youtu.be/w_UKnhmHUGU "Vinilos-monkey-100-events")
+| Ejecución terminal | Video ejecución |
+|----|----|
+|![monkey 100 eventos](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/monkey100.png)| [![monkey 100 eventos video](http://img.youtube.com/vi/w_UKnhmHUGU/0.jpg)](https://youtu.be/w_UKnhmHUGU "Vinilos-monkey-100-events")|
+
 
 
 Después, se empezó a incrementar por el doble la cantidad de eventos, en esta ocasión 200 eventos:
