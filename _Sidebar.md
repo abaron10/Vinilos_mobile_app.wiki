@@ -30,7 +30,8 @@
 * [Resultado escenarios de prueba](Resultado-estrategia-de-pruebas-3)
 * [APK](https://www.mediafire.com/file/tnthuule3yamx6m/Vinilos-Entrega3.apk/file)
 * [Perfilamiento y micro-optimizaciones - WORD](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/EUpLix5SpvtJnSohrtyesW4BlBqVCiYJDLyZPfZYcD54tw?e=NKcbeN)
-* [Perfilamiento y micro-optimizaciones - PDF]()
+* [Perfilamiento y micro-optimizaciones - PDF](
+https://github.com/abaron10/MISW4203_mobile_app/blob/master/reportes/Microoptimizaciones-y-buenas-practicas.pdf)
 * [Accesibilidad- Documento Word](https://uniandes-my.sharepoint.com/:w:/g/personal/wr_ravelo_uniandes_edu_co/ES1o3hTC4bJEgRl4IsEik-8B8m08qaFJxhkYSKue_wg-rA?e=2tjz88)
 * [Accesibilidad- PDF](https://github.com/abaron10/MISW4203_mobile_app/blob/master/reportes/Accesibilidad.pdf)
 
