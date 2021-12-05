@@ -56,3 +56,21 @@ Después de ejecutar las pruebas aleatorias, la aplicación se comportó según 
 #### TestLab
 
 Para realizar las pruebas se creó una nueva app en la consola de Firebase y se ejecutó el test inicial en el dispositivo por defecto: _Pixel 3, API Level 28_
+
+![init testlab](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/testlab1.png)
+
+La prueba tomó 5 minutos en ejecutarse y descubrió 5 actividades y 69 pantallas:
+
+![robo testlab](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/testlab2.png)
+
+Además, tomo screenshots de las 69 pantallas que encontró:
+
+![screenshots testlab](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/testlab3.png)
+
+Y almacenó el video de la ejecución de la prueba:
+
+![video testlab](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/testlab4.png)
+
+Finalmente, graficó el consumo de recursos de la aplicación a lo largo de la prueba, se puede observar que el consumo de CPU no supera el 30% y la mayor parte de la prueba, es menor al 20%, por lo que se puede concluir que el uso de CPU en nuestra app es óptimo.
+
+![performance testlab](https://github.com/abaron10/MISW4203_mobile_app/blob/master/img/testlab5.png)
